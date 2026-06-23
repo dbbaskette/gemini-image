@@ -1,0 +1,14 @@
+# Secret — never commit your API key
+.api_key
+
+# Throwaway generated images
+gemini-image-*.png
+gemini-image-*.jpg
+gemini-image-*.jpeg
+gemini-image-*.webp
+*-test.png
+*-test.jpg
+
+# Python
+__pycache__/
+*.pyc
